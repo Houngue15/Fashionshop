@@ -1,0 +1,79 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+
+    content: [ './resources/**/*.blade.php',
+    './resources/**/*.js',
+    ],
+    theme: {
+        extend: {
+            fontFamily: {
+                display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                    body: ['"Outfit"', 'system-ui', 'sans-serif'],
+            }
+
+            ,
+            colors: {
+                gold: {
+                    DEFAULT: '#C8A96E',
+                        light: '#E2C88A',
+                        dark: '#9A7D45',
+                }
+
+                ,
+                dark: {
+                    DEFAULT: '#0C0C0C',
+                        2: '#141414',
+                        3: '#1E1E1E',
+                        4: '#2A2A2A',
+                }
+
+                ,
+            }
+
+            ,
+            animation: {
+                'fade-up': 'fadeUp .5s ease both',
+                    'fade-in': 'fadeIn .4s ease both',
+            }
+
+            ,
+            keyframes: {
+                fadeUp: {
+                    from: {
+                        opacity: '0', transform: 'translateY(18px)'
+                    }
+
+                    ,
+                    to: {
+                        opacity: '1', transform: 'translateY(0)'
+                    }
+
+                    ,
+                }
+
+                ,
+                fadeIn: {
+                    from: {
+                        opacity: '0'
+                    }
+
+                    ,
+                    to: {
+                        opacity: '1'
+                    }
+
+                    ,
+                }
+
+                ,
+            }
+
+            ,
+        }
+
+        ,
+    }
+
+    ,
+    plugins: [],
+}
